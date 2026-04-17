@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://jxo0oxfp6luw"]
+
+[ext_resource type="Script" uid="uid://cluw25y3o1x08" path="res://scenes/main.gd" id="1_jyhfs"]
+[ext_resource type="Texture2D" uid="uid://dvqydqcyvd7tp" path="res://snake_godot_assets/assets/bg.png" id="3_tefeu"]
+[ext_resource type="PackedScene" uid="uid://baxa55cooksqr" path="res://scenes/hud.tscn" id="4_o6xl0"]
+
+[node name="main" type="Node" unique_id=743170489]
+script = ExtResource("1_jyhfs")
+
+[node name="background" type="Sprite2D" parent="." unique_id=1751251779]
+position = Vector2(500, 550)
+texture = ExtResource("3_tefeu")
+
+[node name="Hud" parent="." unique_id=1638503659 instance=ExtResource("4_o6xl0")]
+
+[node name="MoveTimer" type="Timer" parent="." unique_id=635335196]
+wait_time = 0.1
